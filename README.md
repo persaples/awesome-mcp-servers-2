@@ -334,6 +334,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 <br />
 
 ## 💹 <a name="finance"></a>Finance
+- [Fund-z/fundzwatch-mcp](https://github.com/Fund-z/fundzwatch-mcp) 📇 ☁️ - Business-event intelligence: funding rounds, M&A, executive moves, SEC Form D, UCC liens and DOL Form 5500 benefit plans. 7 of 14 tools need no API key.
 
 > Financial data and cryptocurrency information services.
 
